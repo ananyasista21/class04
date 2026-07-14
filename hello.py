@@ -32,7 +32,9 @@
 def main():
 
     #To print something to the screen in Python.
-    print("\n Hello Python Multiverse!\n\n")
+    print("Enter a number between 1 and 10: ")
+    x = input()
+    print("This is your number: " + x)
 
 
 #Call the main function
